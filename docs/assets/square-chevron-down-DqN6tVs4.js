@@ -1,0 +1,1 @@
+import{a as e}from"./index-Dc_ZI2qO.js";var t=[[`rect`,{width:`18`,height:`18`,x:`3`,y:`3`,rx:`2`,key:`afitv7`}],[`path`,{d:`m16 10-4 4-4-4`,key:`894hmk`}]],n=e(`square-chevron-down`,t);export{t as __iconNode,n as default};

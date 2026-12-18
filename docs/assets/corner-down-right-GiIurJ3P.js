@@ -1,0 +1,1 @@
+import{a as e}from"./index-Dc_ZI2qO.js";var t=[[`path`,{d:`m15 10 5 5-5 5`,key:`qqa56n`}],[`path`,{d:`M4 4v7a4 4 0 0 0 4 4h12`,key:`z08zvw`}]],n=e(`corner-down-right`,t);export{t as __iconNode,n as default};

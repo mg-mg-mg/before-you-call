@@ -1,0 +1,1 @@
+import{a as e}from"./index-Dc_ZI2qO.js";var t=[[`circle`,{cx:`12`,cy:`12`,r:`6`,key:`1vlfrh`}]],n=e(`circle-small`,t);export{t as __iconNode,n as default};
