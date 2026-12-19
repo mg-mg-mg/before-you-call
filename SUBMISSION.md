@@ -2,6 +2,8 @@
 
 Everything MG needs to publish the entry (X post, YouTube upload, entry form). Prepared 2026-12-18.
 
+**Status (2026-12-19 23:24 KST)**: YouTube upload **DONE** — Unlisted, https://www.youtube.com/watch?v=k2cVJKvylbA. Remaining for MG: X public post and the entry form.
+
 ## Entry fields
 
 | Field | Value |
@@ -10,17 +12,18 @@ Everything MG needs to publish the entry (X post, YouTube upload, entry form). P
 | One-liner | Turn a cancelled flight into an interactive call guide that adapts to what the airline says and drafts your follow-up email. |
 | Track | **Application** |
 | Repo link | `https://github.com/mg-mg-mg/before-you-call` |
-| Demo video | `docs/demo.mp4` in the repo (62 s) — upload to YouTube, then use that URL |
+| Demo video | **https://www.youtube.com/watch?v=k2cVJKvylbA** (YouTube, Unlisted, 62 s) — source `docs/demo.mp4` in the repo |
 | Live link (optional) | `https://mg-mg-mg.github.io/before-you-call/` |
 | Best Use of Monid | **No** — Monid is not used in this build |
 | Team | solo |
 
-## YouTube upload
+## YouTube upload — DONE (2026-12-19 23:24 KST)
 
-- File: `docs/demo.mp4` (1280×720, 62 s, with English narration)
+- **URL**: https://www.youtube.com/watch?v=k2cVJKvylbA (short: https://youtu.be/k2cVJKvylbA)
+- Channel: `222countrises` (@222countries) · **Visibility: Unlisted (일부 공개)** · “No, it's not made for kids”
+- Uploaded from: `docs/demo.mp4` (1280×720, 62 s, with English narration)
 - Title: `Before You Call — Know What to Say Next | OpenUI Buildathon`
-- Visibility: Public (or Unlisted — the rules say “a demo video of about a minute (YouTube or Loom)”; public is safest)
-- Description:
+- Description (as uploaded):
 
 ```
 Your flight was cancelled. The airline blames the weather. What do you say next?
@@ -63,7 +66,7 @@ Simulated call · EU 261 (2026) · general information, not legal advice.
 
 ## Checklist before submitting
 
-- [ ] `docs/demo.mp4` uploaded to YouTube and the video opens without signing in
+- [x] `docs/demo.mp4` uploaded to YouTube — **Unlisted**: https://www.youtube.com/watch?v=k2cVJKvylbA (watch page opened and played, "Unlisted" badge shown, 2026-12-19 23:25 KST)
 - [ ] X post is public, contains `@openuidev`, the build link and the video/live link
 - [ ] Repo `https://github.com/mg-mg-mg/before-you-call` is public and shows the README
 - [ ] Live URL `https://mg-mg-mg.github.io/before-you-call/` opens with no login
